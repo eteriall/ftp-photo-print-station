@@ -6,7 +6,7 @@
 
 Send a photo from camera playback to a Mac, adjust its frame, and print it at the event. The app includes its own FTP receiver, a Tkinter gallery and a print queue monitor. The event setup used a Canon EOS R6 Mark II and a Canon SELPHY CP1500.
 
-<img src="assets/print-workflow.svg" alt="Camera sends a JPEG over Wi-Fi to the FTP receiver on the Mac. The gallery saves and frames it, then sends a CUPS job to the SELPHY." width="100%">
+<img src="assets/print-workflow.png" alt="Camera sends a JPEG over Wi-Fi to the FTP receiver on the Mac. The gallery saves and frames it, then sends a CUPS job to the SELPHY." width="100%">
 
 ## Set up the Mac
 
