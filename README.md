@@ -2,6 +2,8 @@
 
 ![Platform: macOS](https://img.shields.io/badge/platform-macOS-484848?style=flat-square) ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square)
 
+<img src="assets/gallery-demo.gif" alt="Selecting a photo on the camera, receiving it on the Mac and collecting the framed SELPHY print" width="100%">
+
 Send a photo from camera playback to a Mac, adjust its frame, and print it at the event. The app includes its own FTP receiver, a Tkinter gallery and a print queue monitor. The event setup used a Canon EOS R6 Mark II and a Canon SELPHY CP1500.
 
 <img src="assets/print-workflow.svg" alt="Camera sends a JPEG over Wi-Fi to the FTP receiver on the Mac. The gallery saves and frames it, then sends a CUPS job to the SELPHY." width="100%">
