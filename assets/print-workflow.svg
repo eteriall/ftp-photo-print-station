@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="930" height="219" viewBox="35 17 930 219" role="img" aria-labelledby="title desc">
+<title id="title">From camera playback to a photo print</title>
+<desc id="desc">The EOS R6 Mark II sends a JPEG over Wi-Fi to an FTP receiver inside the Mac app. The gallery submits the selected image through CUPS to a SELPHY CP1500.</desc>
+<rect width="1000" height="371" fill="#fff"/>
+<g fill="none" stroke="#262626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<rect x="264" y="25" width="472" height="202" rx="8" fill="#fafafa" stroke="#c9c9c9" stroke-width="1.2"/>
+<g transform="translate(28 0)">
+<path d="M56 96H74L81 86H109L117 96H134Q138 96 138 100V140Q138 144 134 144H56Q52 144 52 140V100Q52 96 56 96Z"/>
+<circle cx="97" cy="119" r="17"/><circle cx="97" cy="119" r="11"/><path d="M60 104h9"/>
+</g>
+<g transform="translate(27 0)">
+<rect x="310" y="95" width="76" height="43" rx="5"/><path d="M310 118h76m-66-12h5m-5 22h5m12-22h37m-37 22h37"/>
+</g>
+<g transform="translate(50 0)">
+<rect x="530" y="84" width="90" height="63" rx="4"/><path d="M530 97h90m-79-6h2m5 0h2"/><rect x="544" y="105" width="37" height="32" rx="1"/><path d="m546 133 11-13 8 8 5-6 9 10m10-21h21m-21 8h16m-16 8h19"/>
+</g>
+<g transform="translate(-10 0)">
+<rect x="855" y="82" width="58" height="22"/><rect x="841" y="96" width="86" height="37" rx="6" fill="#fff"/><path d="M853 119H915M916 105h4"/><path d="M858 120H911L907 149H854Z" fill="#fff"/>
+</g>
+<g stroke-width="1.6">
+<g>
+<path d="M184 117H236 M266 117H318" stroke-dasharray="2 5"/>
+<g transform="translate(251 117)">
+<path d="M-10 -2Q0 -12 10 -2 M-6 2Q0 -4 6 2 M-3 5Q0 2 3 5"/>
+<circle cy="8" r="1.25" fill="#262626" stroke="none"/>
+</g>
+<path d="M312 112L318 117L312 122"/>
+</g>
+<path d="M430 117H564 M558 112L564 117L558 122"/>
+<g>
+<path d="M684 117H736 M766 117H818" stroke-dasharray="2 5"/>
+<g transform="translate(751 117)">
+<path d="M-10 -2Q0 -12 10 -2 M-6 2Q0 -4 6 2 M-3 5Q0 2 3 5"/>
+<circle cy="8" r="1.25" fill="#262626" stroke="none"/>
+</g>
+<path d="M812 112L818 117L812 122"/>
+</g>
+</g>
+</g>
+<g fill="#202020" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="500" y="53" font-size="13">https://github.com/eteriall/ftp-photo-print-station</text>
+<rect x="200" y="76" width="103" height="19" fill="white"/><rect x="699" y="76" width="104" height="19" fill="white"/><g font-size="13" fill="#555"><text x="251" y="90">FTP over Wi-Fi</text><text x="751" y="90">CUPS print job</text></g>
+<g font-weight="600" font-size="22"><text x="125" y="184">Camera</text><text x="375" y="184">FTP receiver</text><text x="625" y="184">Photo gallery</text><text x="875" y="184">Photo printer</text></g>
+<g font-size="15" fill="#555"><text x="125" y="209">EOS R6 Mark II</text><text x="875" y="209">SELPHY CP1500</text></g>
+</g>
+
+
+
+</svg>
